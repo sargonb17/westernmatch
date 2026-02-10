@@ -1,0 +1,10 @@
+
+{
+  "name": "WesternMatch",
+  "description": "The premium dating and social hub exclusive to Western University students. Authenticated via @uwo.ca, designed for Mustangs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

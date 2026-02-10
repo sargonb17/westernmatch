@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>WesternMatch</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --western-purple: #4F2683;
+      --western-purple-light: #7E57C2;
+      --ios-bg: #F2F2F7;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: white;
+      color: #1c1c1e;
+      overscroll-behavior-y: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .purple-gradient {
+      background: linear-gradient(135deg, #4F2683 0%, #7E57C2 100%);
+    }
+    .purple-gradient-mesh {
+      background-color: #4F2683;
+      background-image: 
+        radial-gradient(at 0% 0%, hsla(264,67%,33%,1) 0, transparent 50%), 
+        radial-gradient(at 50% 0%, hsla(264,67%,45%,1) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, hsla(264,67%,55%,1) 0, transparent 50%);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .ios-shadow {
+      box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.06), 0 2px 12px -1px rgba(0, 0, 0, 0.02);
+    }
+    @keyframes subtle-float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .animate-float {
+      animation: subtle-float 6s ease-in-out infinite;
+    }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://esm.sh/react@^19.2.4",
+      "react/": "https://esm.sh/react@^19.2.4/",
+      "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+      "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+      "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+      "framer-motion": "https://esm.sh/framer-motion@^12.34.0"
+    }
+  }
+  </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="m-0 p-0 overflow-hidden select-none">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
